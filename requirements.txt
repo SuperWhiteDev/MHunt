@@ -1,0 +1,6 @@
+requests>=2.32.3
+BeautifulSoup>=4.13.3
+spotipy>=2.25.1
+mutagen>=1.47.0
+yt-dlp>=2025.8.27
+lyricsgenius>=3.7.2
